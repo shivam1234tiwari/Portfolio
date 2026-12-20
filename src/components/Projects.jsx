@@ -15,14 +15,6 @@ const GitHubIcon = ({ className = "w-5 h-5" }) => (
 
 const projects = [
   {
-    title: "EventHub",
-    description:
-      "A modern event booking platform for exploring events and managing event-related activities.",
-    tech: ["React", "Node.js", "Express.js", "MongoDB"],
-    github: "https://github.com/shivam1234tiwari/EventHub-Project",
-    demo: "https://eventhub-nine-ruddy.vercel.app/",
-  },
-  {
     title: "Rent-A-Ride",
     description:
       "A vehicle rental management application featuring user authentication and vehicle booking functionality.",
@@ -66,9 +58,27 @@ const projects = [
       "MongoDB",
       "REST API",
     ],
-    // Replace this URL if your GitHub repository has a different name.
     github: "https://github.com/shivam1234tiwari/api-monitoring-platform",
     demo: "https://api-monitoring-management.vercel.app/",
+  },
+  {
+    title: "Multi-Tenant SaaS & RBAC Engine",
+    description:
+      "An enterprise-focused multi-tenant SaaS backend featuring tenant-level data isolation, JWT authentication, role-based access control, Redis caching, atomic idempotency, Razorpay integration, API security, Docker containerization, and automated GitLab CI/CD.",
+    tech: [
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Redis",
+      "JWT",
+      "RBAC",
+      "Docker",
+      "GitLab CI/CD",
+      "Razorpay",
+    ],
+    github:
+      "https://github.com/shivam1234tiwari/multi-tenant-saas-rbac-engine",
+    demo: "",
   },
 ];
 
@@ -78,7 +88,6 @@ export default function Projects() {
       id="projects"
       className="mx-auto max-w-7xl scroll-mt-20 px-6 py-20"
     >
-      {/* Section Heading */}
       <div className="mb-12 text-center">
         <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-cyan-500 dark:text-cyan-400">
           What I've built
@@ -97,7 +106,6 @@ export default function Projects() {
         </p>
       </div>
 
-      {/* Projects Grid */}
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
         {projects.map((project) => {
           const hasDemo = Boolean(project.demo?.trim());
@@ -108,7 +116,6 @@ export default function Projects() {
               className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-cyan-500/50 hover:shadow-xl hover:shadow-cyan-500/5 dark:border-slate-800 dark:bg-slate-900/50 dark:shadow-none"
             >
               <div>
-                {/* Project Icon */}
                 <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl border border-cyan-500/20 bg-cyan-500/10">
                   <GitHubIcon className="h-6 w-6 text-cyan-500 dark:text-cyan-400" />
                 </div>
@@ -121,7 +128,6 @@ export default function Projects() {
                   {project.description}
                 </p>
 
-                {/* Technology Tags */}
                 <div className="mb-6 flex flex-wrap gap-2">
                   {project.tech.map((technology) => (
                     <span
@@ -134,7 +140,6 @@ export default function Projects() {
                 </div>
               </div>
 
-              {/* Action Buttons */}
               <div className="flex items-center gap-3 border-t border-slate-200 pt-4 dark:border-slate-800">
                 <a
                   href={project.github}
@@ -170,7 +175,6 @@ export default function Projects() {
         })}
       </div>
 
-      {/* GitHub Profile */}
       <div className="mt-12 text-center">
         <a
           href="https://github.com/shivam1234tiwari"
