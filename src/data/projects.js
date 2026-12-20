@@ -1,68 +1,54 @@
-import eventhub from "../assets/images/eventhub.png";
+
 import rentride from "../assets/images/rentride.png";
 import ecommerce from "../assets/images/ecommerce.png";
 import auth from "../assets/images/auth.png";
 import titanfit from "../assets/images/titanfit-gym.png";
 import pulsemonitor from "../assets/images/pulseMonitor.png";
+import multiTenantSaas from "../assets/images/multi-tenant-saas.png";
 
 const projects = [
   {
     id: 1,
-    title: "EventHub",
-    image: eventhub,
-    description:
-      "Event management and booking platform built with React and Node.js.",
-    tech: ["React", "Node.js", "Express.js", "MongoDB"],
-    github:
-      "https://github.com/shivam1234tiwari/EventHub-Project",
-    demo: "https://eventhub-nine-ruddy.vercel.app/",
-  },
-  {
-    id: 2,
     title: "Rent-a-Ride",
     image: rentride,
     description:
       "Vehicle rental platform with user authentication and booking management.",
     tech: ["React", "Node.js", "Express.js", "MongoDB"],
-    github:
-      "https://github.com/shivam1234tiwari/Rent-a-Ride",
+    github: "https://github.com/shivam1234tiwari/Rent-a-Ride",
     demo: "https://rent-a-ride1.vercel.app/",
   },
   {
-    id: 3,
+    id: 2,
     title: "Authentication System",
     image: auth,
     description:
       "Authentication system featuring registration, login, JWT-based authentication, and protected routes.",
     tech: ["Node.js", "Express.js", "MongoDB", "JWT"],
-    github:
-      "https://github.com/shivam1234tiwari/Auth-Project",
+    github: "https://github.com/shivam1234tiwari/Auth-Project",
     demo: "https://auth-project-inwh.onrender.com/",
   },
   {
-    id: 4,
+    id: 3,
     title: "E-commerce",
     image: ecommerce,
     description:
       "Full-stack e-commerce application with product management and an admin dashboard.",
     tech: ["React", "Node.js", "Express.js", "MongoDB"],
-    github:
-      "https://github.com/shivam1234tiwari/E-Commerce",
+    github: "https://github.com/shivam1234tiwari/E-Commerce",
     demo: "",
   },
   {
-    id: 5,
+    id: 4,
     title: "TitanFit Gym",
     image: titanfit,
     description:
       "Gym and fitness web application built with the MERN stack.",
     tech: ["React", "Node.js", "Express.js", "MongoDB"],
-    github:
-      "https://github.com/shivam1234tiwari/titanfit-gym",
+    github: "https://github.com/shivam1234tiwari/titanfit-gym",
     demo: "https://titanfit-gym.vercel.app/",
   },
   {
-    id: 6,
+    id: 5,
     title: "PulseMonitor",
     image: pulsemonitor,
     description:
@@ -75,9 +61,28 @@ const projects = [
       "MongoDB",
       "REST API",
     ],
-    github:
-      "https://github.com/shivam1234tiwari/api-monitoring-platform",
+    github: "https://github.com/shivam1234tiwari/api-monitoring-platform",
     demo: "https://api-monitoring-management.vercel.app/",
+  },
+  {
+    id: 6,
+    title: "Multi-Tenant SaaS & RBAC Engine",
+    image: multiTenantSaas,
+    description:
+      "Enterprise-focused multi-tenant SaaS backend with tenant data isolation, JWT authentication, role-based access control, Redis caching, idempotency, Razorpay integration, Docker containerization, and GitLab CI/CD.",
+    tech: [
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "Redis",
+      "JWT",
+      "RBAC",
+      "Docker",
+      "GitLab CI/CD",
+      "Razorpay",
+    ],
+    github: "https://github.com/shivam1234tiwari/multi-tenant-saas-rbac-engine",
+    demo: "",
   },
 ];
 
