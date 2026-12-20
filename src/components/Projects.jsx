@@ -1,4 +1,3 @@
-
 import React from "react";
 import { ExternalLink } from "lucide-react";
 
@@ -42,7 +41,7 @@ const projects = [
     title: "TitanFit Gym",
     description:
       "A gym and fitness platform built to organize fitness-related information and services.",
-    tech: ["React", "Node.js", "Express.js", "MongoDB"],
+    tech: ["React", "Node.js", "Express.js", "MongoDB","Docker","CI/CD"],
     github: "https://github.com/shivam1234tiwari/titanfit-gym",
     demo: "https://titanfit-gym.vercel.app/",
   },
